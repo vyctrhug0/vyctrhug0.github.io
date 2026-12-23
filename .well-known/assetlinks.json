@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.vyctrhug0.twa",
+        "sha256_cert_fingerprints": ["72:CC:F6:EF:77:4C:CB:EA:29:A7:54:F4:5F:C3:35:1A:72:0D:97:57:39:07:B1:CC:D6:2A:42:A3:09:7F:01:12"]
+      }
+    }]
